@@ -1,0 +1,26 @@
+{
+    "type": "array",
+    "items": {
+        "type": "object",
+        "properties": {
+            "date": {
+                "type": "string"
+            },
+            "description": {
+                "type": "string"
+            },
+            "id": {
+                "type": "integer"
+            },
+            "petId": {
+                "type": "integer"
+            }
+        },
+        "required": [
+            "date",
+            "description",
+            "id",
+            "petId"
+        ]
+    }
+}
