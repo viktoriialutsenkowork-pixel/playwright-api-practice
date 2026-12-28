@@ -4,8 +4,8 @@ console.log('Test environment is: ' + env)
 
 const config = {
     apiUrl: 'https://petclinic-api.bondaracademy.com/petclinic/api',
-    userEmail: process.env.USERNAME,
-    userPassword: process.env.PASSWORD
+    userEmail: process.env.PETCLINIC_USERNAME,
+    userPassword: process.env.PETCLINIC_PASSWORD
 }
 
 if(env === 'qa'){
