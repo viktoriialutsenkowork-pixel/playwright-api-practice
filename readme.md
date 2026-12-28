@@ -24,8 +24,8 @@ Use the Swagger page to explore the available endpoints, request/response payloa
 3. Create a `.env` file in the root of the project. Use `.env-SAMPLE` as an example.
 4. Update the `.env` file with your valid Bondar Academy credentials:
     ```
-    USERNAME='test@test.com'
-    PASSWORD='Welcome1'
+    PETCLINIC_USERNAME='test@test.com'
+    PETCLINIC_PASSWORD='Welcome1'
     ```
 5. Run the sample test to make sure everything works:
     ```bash
